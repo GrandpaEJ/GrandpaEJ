@@ -11,67 +11,67 @@
     <g transform="translate(25, 65)">
       <circle cx="5" cy="-4" r="5" fill="#555555" />
       <text x="18" y="0" class="lang-name">C</text>
-      <text x="300" y="0" class="lang-percent" text-anchor="end">33.2%</text>
+      <text x="300" y="0" class="lang-percent" text-anchor="end">35.1%</text>
       
       <!-- Progress Bar Background -->
       <line x1="0" y1="12" x2="300" y2="12" stroke="#21262d" stroke-width="8" stroke-linecap="round" />
       
       <!-- Progress Bar Foreground -->
-      <line x1="0" y1="12" x2="92.88637539060238" y2="12" stroke="#555555" stroke-width="8" stroke-linecap="round" />
+      <line x1="0" y1="12" x2="98.2889811885467" y2="12" stroke="#555555" stroke-width="8" stroke-linecap="round" />
     </g>
     <g transform="translate(25, 105)">
       <circle cx="5" cy="-4" r="5" fill="#3572A5" />
       <text x="18" y="0" class="lang-name">Python</text>
-      <text x="300" y="0" class="lang-percent" text-anchor="end">15.8%</text>
+      <text x="300" y="0" class="lang-percent" text-anchor="end">15.2%</text>
       
       <!-- Progress Bar Background -->
       <line x1="0" y1="12" x2="300" y2="12" stroke="#21262d" stroke-width="8" stroke-linecap="round" />
       
       <!-- Progress Bar Foreground -->
-      <line x1="0" y1="12" x2="44.10769504802963" y2="12" stroke="#3572A5" stroke-width="8" stroke-linecap="round" />
+      <line x1="0" y1="12" x2="42.653958838510746" y2="12" stroke="#3572A5" stroke-width="8" stroke-linecap="round" />
     </g>
     <g transform="translate(25, 145)">
       <circle cx="5" cy="-4" r="5" fill="#dea584" />
       <text x="18" y="0" class="lang-name">Rust</text>
-      <text x="300" y="0" class="lang-percent" text-anchor="end">13.8%</text>
+      <text x="300" y="0" class="lang-percent" text-anchor="end">13.3%</text>
       
       <!-- Progress Bar Background -->
       <line x1="0" y1="12" x2="300" y2="12" stroke="#21262d" stroke-width="8" stroke-linecap="round" />
       
       <!-- Progress Bar Foreground -->
-      <line x1="0" y1="12" x2="38.57289978878538" y2="12" stroke="#dea584" stroke-width="8" stroke-linecap="round" />
+      <line x1="0" y1="12" x2="37.30158372776609" y2="12" stroke="#dea584" stroke-width="8" stroke-linecap="round" />
     </g>
     <g transform="translate(25, 185)">
       <circle cx="5" cy="-4" r="5" fill="#f1e05a" />
       <text x="18" y="0" class="lang-name">JavaScript</text>
-      <text x="300" y="0" class="lang-percent" text-anchor="end">9.1%</text>
+      <text x="300" y="0" class="lang-percent" text-anchor="end">8.8%</text>
       
       <!-- Progress Bar Background -->
       <line x1="0" y1="12" x2="300" y2="12" stroke="#21262d" stroke-width="8" stroke-linecap="round" />
       
       <!-- Progress Bar Foreground -->
-      <line x1="0" y1="12" x2="25.382708972281694" y2="12" stroke="#f1e05a" stroke-width="8" stroke-linecap="round" />
+      <line x1="0" y1="12" x2="24.546125625804283" y2="12" stroke="#f1e05a" stroke-width="8" stroke-linecap="round" />
     </g>
     <g transform="translate(25, 225)">
       <circle cx="5" cy="-4" r="5" fill="#00ADD8" />
       <text x="18" y="0" class="lang-name">Go</text>
-      <text x="300" y="0" class="lang-percent" text-anchor="end">8.4%</text>
+      <text x="300" y="0" class="lang-percent" text-anchor="end">8.2%</text>
       
       <!-- Progress Bar Background -->
       <line x1="0" y1="12" x2="300" y2="12" stroke="#21262d" stroke-width="8" stroke-linecap="round" />
       
       <!-- Progress Bar Foreground -->
-      <line x1="0" y1="12" x2="23.612746658179507" y2="12" stroke="#00ADD8" stroke-width="8" stroke-linecap="round" />
+      <line x1="0" y1="12" x2="22.834499125956096" y2="12" stroke="#00ADD8" stroke-width="8" stroke-linecap="round" />
     </g>
     <g transform="translate(25, 265)">
       <circle cx="5" cy="-4" r="5" fill="#A97BFF" />
       <text x="18" y="0" class="lang-name">Kotlin</text>
-      <text x="300" y="0" class="lang-percent" text-anchor="end">8.1%</text>
+      <text x="300" y="0" class="lang-percent" text-anchor="end">7.9%</text>
       
       <!-- Progress Bar Background -->
       <line x1="0" y1="12" x2="300" y2="12" stroke="#21262d" stroke-width="8" stroke-linecap="round" />
       
       <!-- Progress Bar Foreground -->
-      <line x1="0" y1="12" x2="22.819317458480413" y2="12" stroke="#A97BFF" stroke-width="8" stroke-linecap="round" />
+      <line x1="0" y1="12" x2="21.98217461947886" y2="12" stroke="#A97BFF" stroke-width="8" stroke-linecap="round" />
     </g>
 </svg>
